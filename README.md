@@ -7,31 +7,35 @@ A. Authentication and Authorization
 
 1. Create Login and Register Page
 2. Test database, endpoint, and token
-3.
 
-4. POST: api/auth/register
-5. POST: api/auth/login
-6. GET: api/cart
-7. POST: api/cart
-8. PUT: api/cart/{id}
-9. DELETE: api/cart/{id}
-10. GET: api/category
-11. POST: api/category
-12. GET: api/category/{id}
-13. PUT: api/category/{id}
-14. DELETE: api/category/{id}
-15. GET: api/order
-16. POST: api/order
-17. GET: api/order/{id}
-18. GET: api/product
-19. POST: api/product
-20. GET: api/product/{id}
-21. PUT: api/product/{id}
-22. DELETE: api/product/{id}
-23. GET: api/shippingaddress
-24. POST: api/shippingaddress
-25. PUT: api/shippingaddress/{id}
-26. DELETE: api/shippingaddress/{id}
+B. Auth Context
+
+1. Create Auth Context
+2. Create Protected Routes
+
+3. POST: api/auth/register
+4. POST: api/auth/login
+5. GET: api/cart
+6. POST: api/cart
+7. PUT: api/cart/{id}
+8. DELETE: api/cart/{id}
+9. GET: api/category
+10. POST: api/category
+11. GET: api/category/{id}
+12. PUT: api/category/{id}
+13. DELETE: api/category/{id}
+14. GET: api/order
+15. POST: api/order
+16. GET: api/order/{id}
+17. GET: api/product
+18. POST: api/product
+19. GET: api/product/{id}
+20. PUT: api/product/{id}
+21. DELETE: api/product/{id}
+22. GET: api/shippingaddress
+23. POST: api/shippingaddress
+24. PUT: api/shippingaddress/{id}
+25. DELETE: api/shippingaddress/{id}
 
 # React + TypeScript + Vite
 
