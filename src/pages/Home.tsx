@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../api";
+import { useAuth } from "../context/AuthContext";
 
 interface Product {
   id: string;
