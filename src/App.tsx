@@ -4,10 +4,19 @@ import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 
+import AdminProducts from "./pages/AdminProducts";
+import AdminCategories from "./pages/AdminCategories";
+
+import ProtectedRoute from "./ProtectedRoute";
+
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <Home />,
+    element: (
+      <ProtectedRoute adminOnly={false}>
+        <Home />
+      </ProtectedRoute>
+    ),
   },
   {
     path: "/register",
@@ -16,6 +25,14 @@ const router = createBrowserRouter([
   {
     path: "/login",
     element: <Login />,
+  },
+  {
+    path: "/admin/products",
+    element: <AdminProducts />,
+  },
+  {
+    path: "/admin/categories",
+    element: <AdminCategories />,
   },
 ]);
 

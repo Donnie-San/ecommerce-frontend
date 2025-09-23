@@ -1,15 +1,13 @@
 What I've Done:
 
 1. Create .env and .gitignore it
-2. Installed axios and react router
+2. Installed axios and react-router-dom
 
 A. Authentication and Authorization
-
 1. Create Login and Register Page
-2. Test database, endpoint, and token
+2. Test database, endpoint, and token storage
 
 B. Auth Context
-
 1. Create Auth Context
 2. Create Protected Routes
 
